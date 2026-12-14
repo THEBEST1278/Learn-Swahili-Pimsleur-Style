@@ -62,7 +62,7 @@
     // the last syllable but one. Vowels in English spelling: a = ah, e = eh, i = ee, o = oh, u = oo.
     //   habari → hah-BAH-ree · asante → ah-SAHN-teh · mtoto → m-TOH-toh · nchi → N-chee · ng'ombe → NGOHM-beh
     // An m or n before another consonant at the start of a word is a syllable of its own (m-tu, n-chi),
-    // except before b, v, w (m) and d, g, j, z (n), where it slides into the next sound (mbuzi, ndizi, nzuri).
+    // except before b, w (m) and d, g, j, z (n), where it slides into the next sound (mbuzi, mwalimu, ndizi, nzuri).
     romanize(text) {
       const V = { a: 'ah', e: 'eh', i: 'ee', o: 'oh', u: 'oo' };
       const ONSET = /^(?:[mn]?(?:ch|sh|th|dh|gh|kh|ny|ŋ|[bcdfghjklmnprstvwyz])?[wy]?)$/;
@@ -74,7 +74,7 @@
         if (tail) syl[syl.length - 1] += tail;
         // a syllabic m or n at the start of a word: its own syllable
         const m = syl[0].match(/^([mn])(?=[^aeiou])/);
-        if (m && !(m[1] === 'm' ? /^m[bvwy]/ : /^n(?:[dgjzy]|$)/).test(syl[0]) && syl[0].length > 2) {
+        if (m && !(m[1] === 'm' ? /^m[bwy]/ : /^n(?:[dgjzy]|$)/).test(syl[0]) && syl[0].length > 2) {
           syl = [m[1], syl[0].slice(1), ...syl.slice(1)];
         }
         const first = syl[0] === 'm' || syl[0] === 'n' ? 1 : 0;

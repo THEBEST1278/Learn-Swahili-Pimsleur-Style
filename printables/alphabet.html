@@ -49,7 +49,7 @@
     const parts = [
       { title: 'Vowels', keys: /^vowels$/, tip: 'Five vowels, always pure and always said: a as in father, e as in bed, i as in ski, o as in more, u as in rule. No vowel is silent, and two vowels together are both said: saa is sa-a.' },
       { title: 'Letters that sound different', keys: /^consonants-/, tip: 'ch, sh and j as in English. ny is one sound, as in canyon. ng\' is the ng of singer, ng the ng of finger. th as in think, dh as in this, gh from the back of the throat. The r is a light tap, and g is always hard.' },
-      { title: 'Sounds that start with m or n', keys: /^nasals$/, tip: 'Before another consonant at the start of a word, m and n are a beat of their own: mtu is m-too, nchi is n-chee. Before b, d, g, j, z and v they slide into it: mbuzi, ndizi, nzuri.' },
+      { title: 'Sounds that start with m or n', keys: /^nasals$/, tip: 'Before another consonant at the start of a word, m and n are a beat of their own: mtu is m-too, nchi is n-chee. Before b, d, g, j and z they slide into it: mbuzi, ndizi, nzuri.' },
     ];
     const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
     const chart = document.getElementById('chart');
