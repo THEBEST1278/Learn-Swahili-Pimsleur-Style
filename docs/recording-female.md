@@ -457,12 +457,12 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `51f1fe1ab1` | kuna joto | KOO-nah JOH-toh | it's hot |  |
 | `dcd9e2e509` | leo kuna joto sana | LEH-oh KOO-nah JOH-toh SAH-nah | it's very hot today |  |
 | `0cd9886f41` | kuna baridi | KOO-nah bah-REE-dee | it's cold |  |
-| `77703fd80d` | mvua inanyesha | MVOO-ah ee-nah-NYEH-shah | it's raining |  |
+| `77703fd80d` | mvua inanyesha | m-VOO-ah ee-nah-NYEH-shah | it's raining |  |
 | `5017780a83` | kuna upepo | KOO-nah oo-PEH-poh | it's windy |  |
-| `b1a22ce8f3` | kesho mvua itanyesha | KEH-shoh MVOO-ah ee-tah-NYEH-shah | it will rain tomorrow |  |
+| `b1a22ce8f3` | kesho mvua itanyesha | KEH-shoh m-VOO-ah ee-tah-NYEH-shah | it will rain tomorrow |  |
 | `68b6312691` | masika | mah-SEE-kah | the long rains |  |
 | `6a26c13a42` | hali ya hewa ikoje leo? | HAH-lee yah HEH-wah ee-KOH-jeh LEH-oh? | conversation: What's the weather like today? |  |
-| `320ff34511` | mvua inanyesha. | MVOO-ah ee-nah-NYEH-shah. | conversation: It's raining. |  |
+| `320ff34511` | mvua inanyesha. | m-VOO-ah ee-nah-NYEH-shah. | conversation: It's raining. |  |
 | `f9f1f90d8e` | na kesho? | nah KEH-shoh? | conversation: And tomorrow? |  |
 | `28055d96b0` | kesho kuna jua. kuna joto sana. | KEH-shoh KOO-nah JOO-ah. KOO-nah JOH-toh SAH-nah. | conversation: Tomorrow it's sunny. It's very hot. |  |
 
@@ -790,7 +790,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `3e054e2841` | tena | TEH-nah | again |  |
 | `2981060181` | ninapenda chai lakini sipendi kahawa | nee-nah-PEHN-dah CHAH-ee lah-KEE-nee see-PEHN-dee kah-HAH-wah | I like tea but I don't like coffee |  |
 | `5e2cd4dfef` | nimechoka kwa sababu nilifanya kazi sana | nee-meh-CHOH-kah kwah sah-BAH-boo nee-lee-FAH-nyah KAH-zee SAH-nah | I'm tired because I worked a lot |  |
-| `8eb02e2667` | kama mvua itanyesha, nitabaki nyumbani | KAH-mah MVOO-ah ee-tah-NYEH-shah, nee-tah-BAH-kee nyoom-BAH-nee | if it rains, I'll stay at home |  |
+| `8eb02e2667` | kama mvua itanyesha, nitabaki nyumbani | KAH-mah m-VOO-ah ee-tah-NYEH-shah, nee-tah-BAH-kee nyoom-BAH-nee | if it rains, I'll stay at home |  |
 | `d5be711b4f` | unataka kahawa au chai? | oo-nah-TAH-kah kah-HAH-wah AH-oo CHAH-ee? | conversation: Do you want coffee or tea? |  |
 | `47fcf9116d` | ninapenda chai lakini sipendi kahawa. | nee-nah-PEHN-dah CHAH-ee lah-KEE-nee see-PEHN-dee kah-HAH-wah. | conversation: I like tea but I don't like coffee. |  |
 | `a302c8f5af` | kwa sababu kahawa ni chungu. | kwah sah-BAH-boo kah-HAH-wah nee CHOON-goo. | conversation: Because coffee is bitter. |  |
@@ -805,7 +805,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `e5520e8825` | nilinunua ndizi na nyanya | nee-lee-noo-NOO-ah NDEE-zee nah NYAH-nyah | I bought bananas and tomatoes |  |
 | `133445be95` | halafu nilimwona rafiki yangu | hah-LAH-foo nee-lee-MWOH-nah rah-FEE-kee YAHN-goo | then I saw my friend |  |
 | `ffcb6d3992` | tulikunywa chai pamoja | too-lee-KOO-nywah CHAH-ee pah-MOH-jah | we drank tea together |  |
-| `5a455d8f40` | halafu mvua ilianza kunyesha | hah-LAH-foo MVOO-ah ee-lee-AHN-zah koo-NYEH-shah | then it started to rain |  |
+| `5a455d8f40` | halafu mvua ilianza kunyesha | hah-LAH-foo m-VOO-ah ee-lee-AHN-zah koo-NYEH-shah | then it started to rain |  |
 | `5a12343b85` | tulirudi nyumbani | too-lee-ROO-dee nyoom-BAH-nee | we went back home |  |
 | `aecbb64de4` | ilikuwa siku nzuri | ee-lee-KOO-wah SEE-koo NZOO-ree | it was a good day |  |
 | `f23656e905` | kilitokea nini? | kee-lee-toh-KEH-ah NEE-nee? | what happened? |  |
@@ -815,7 +815,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `798d3ea484` | jana nilikwenda sokoni. halafu nilimwona rafiki yangu. | JAH-nah nee-lee-KWEHN-dah soh-KOH-nee. hah-LAH-foo nee-lee-MWOH-nah rah-FEE-kee YAHN-goo. | conversation: Yesterday I went to the market. Then I saw my friend. |  |
 | `e6052464c6` | halafu? | hah-LAH-foo? | conversation: And then? |  |
 | `43c7a97f53` | tulikunywa chai pamoja. | too-lee-KOO-nywah CHAH-ee pah-MOH-jah. | conversation: We drank tea together. |  |
-| `96b33342f7` | halafu mvua ilianza kunyesha, na tulirudi nyumbani. | hah-LAH-foo MVOO-ah ee-lee-AHN-zah koo-NYEH-shah, nah too-lee-ROO-dee nyoom-BAH-nee. | conversation: Then it started to rain, and we went back home. |  |
+| `96b33342f7` | halafu mvua ilianza kunyesha, na tulirudi nyumbani. | hah-LAH-foo m-VOO-ah ee-lee-AHN-zah koo-NYEH-shah, nah too-lee-ROO-dee nyoom-BAH-nee. | conversation: Then it started to rain, and we went back home. |  |
 | `d20e4a2904` | ilikuwa siku nzuri! | ee-lee-KOO-wah SEE-koo NZOO-ree! | conversation: It was a good day! |  |
 
 ## The alphabet
