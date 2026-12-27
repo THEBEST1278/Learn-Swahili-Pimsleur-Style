@@ -1,6 +1,6 @@
 # Phrases to record: female voice
 
-For a woman: these are the forms a woman says. 0 of 649 recorded so far.
+For a woman: these are the forms a woman says. 0 of 681 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -844,3 +844,40 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `2a7ea10401` | ndege | NDEH-geh | example for nd: bird; plane |  |
 | `ab36ca51b0` | ngoma | NGOH-mah | name of ng (letter) |  |
 | `323de0accc` | mwanzo | MWAHN-zoh | example for nz: the beginning |  |
+
+## Short texts
+
+| File name | Swahili | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `3f73ec6e7a` | wazi | WAH-zee | Signs in town: Open |  |
+| `a9a9d848c9` | leo pamefungwa | LEH-oh pah-meh-FOON-gwah | Signs in town: Closed today |  |
+| `cb52f310d2` | njia ya kutoka | NJEE-ah yah koo-TOH-kah | Signs in town: Exit |  |
+| `b10d7155ce` | choo | CHOH-oh | Signs in town: Toilet |  |
+| `fa93d918e7` | habari! jina langu ni amina. | hah-BAH-ree! JEE-nah LAHN-goo nee ah-MEE-nah. | Amina introduces herself: Hello! My name is Amina. |  |
+| `2d977165ff` | ninakaa Dar es Salaam. | nee-nah-KAH-ah dahr ehs sah-LAH-ahm. | Amina introduces herself: I live in Dar es Salaam. |  |
+| `7d4a7249ec` | nina miaka thelathini, na mimi ni mwalimu. | NEE-nah mee-AH-kah theh-lah-THEE-nee, nah MEE-mee nee mwah-LEE-moo. | Amina introduces herself: I'm thirty, and I'm a teacher. |  |
+| `58b40be2f7` | nimeolewa, na nina watoto wawili. | nee-meh-oh-LEH-wah, nah NEE-nah wah-TOH-toh wah-WEE-lee. | Amina introduces herself: I'm married and I have two children. |  |
+| `bdf810cf00` | ninapenda muziki. | nee-nah-PEHN-dah moo-ZEE-kee. | Amina introduces herself: I like music. |  |
+| `7b172f9016` | tafadhali, nenda sokoni. | tah-fah-DHAH-lee, NEHN-dah soh-KOH-nee. | A shopping list: Please go to the market. |  |
+| `6799a56e00` | tunahitaji mkate, maziwa na mayai. | too-nah-hee-TAH-jee m-KAH-teh, mah-ZEE-wah nah mah-YAH-ee. | A shopping list: We need bread, milk and eggs. |  |
+| `e64a996a02` | na kilo moja ya nyanya. | nah KEE-loh MOH-jah yah NYAH-nyah. | A shopping list: And a kilo of tomatoes. |  |
+| `48a2c0495f` | usinunue samaki: ni ghali sana. | oo-see-noo-NOO-eh sah-MAH-kee: nee GHAH-lee SAH-nah. | A shopping list: Don't buy fish: it's too expensive. |  |
+| `c3590b0e4e` | asante! tutaonana jioni. | ah-SAHN-teh! too-tah-oh-NAH-nah jee-OH-nee. | A shopping list: Thank you! See you this evening. |  |
+| `ad325b2de9` | habari! sasa niko Arusha. | hah-BAH-ree! SAH-sah NEE-koh ah-ROO-shah. | A message from Arusha: Hi! I'm in Arusha now. |  |
+| `9597c559c9` | ni mara yangu ya kwanza hapa, na ni pazuri sana. | nee MAH-rah YAHN-goo yah KWAHN-zah HAH-pah, nah nee pah-ZOO-ree SAH-nah. | A message from Arusha: This is my first time here, and it's very beautiful. |  |
+| `e134d22552` | jana nilikwenda makumbusho. | JAH-nah nee-lee-KWEHN-dah mah-koom-BOO-shoh. | A message from Arusha: Yesterday I went to the museum. |  |
+| `d8887742e2` | chakula ni kitamu sana, na ni rahisi. | chah-KOO-lah nee kee-TAH-moo SAH-nah, nah nee rah-HEE-see. | A message from Arusha: The food is very good, and it's cheap. |  |
+| `ca54a8dff2` | kesho mvua itanyesha, kwa hiyo nitabaki hotelini. | KEH-shoh m-VOO-ah ee-tah-NYEH-shah, kwah HEE-yoh nee-tah-BAH-kee hoh-teh-LEE-nee. | A message from Arusha: Tomorrow it will rain, so I'm staying at the hotel. |  |
+| `cb8a7bb37e` | nimekukumbuka! | nee-meh-koo-koom-BOO-kah! | A message from Arusha: I miss you! |  |
+| `152a771f28` | habari, mpenzi! hujambo leo? | hah-BAH-ree, m-PEHN-zee! hoo-JAHM-boh LEH-oh? | A message from Grandma: Hello, my dear! How are you today? |  |
+| `9514ff4d5f` | mama yako alisema una homa. | MAH-mah YAH-koh ah-lee-SEH-mah OO-nah HOH-mah. | A message from Grandma: Your mum says you have a fever. |  |
+| `e4add779e4` | kunywa chai na lala sana. | KOO-nywah CHAH-ee nah LAH-lah SAH-nah. | A message from Grandma: Drink tea and sleep a lot. |  |
+| `512ed8f41e` | usiende kazini kesho. | oo-see-EHN-deh kah-ZEE-nee KEH-shoh. | A message from Grandma: Don't go to work tomorrow. |  |
+| `925c359f5b` | ninakuombea. | nee-nah-koo-ohm-BEH-ah. | A message from Grandma: I'm praying for you. |  |
+| `ef1de1cb25` | ugua pole! Mungu akubariki! | oo-GOO-ah POH-leh! MOON-goo ah-koo-bah-REE-kee! | A message from Grandma: Get well soon. God bless you! |  |
+| `cd149e8e36` | siku moja, Neema alikwenda sokoni. | SEE-koo MOH-jah, neh-EH-mah ah-lee-KWEHN-dah soh-KOH-nee. | The lost wallet: One day Neema went to the market. |  |
+| `1c1abaf6b3` | ghafla alisema: "pochi yangu iko wapi?" | GHAHF-lah ah-lee-SEH-mah: "POH-chee YAHN-goo EE-koh WAH-pee?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `fa5e7ba1bf` | alikuwa na wasiwasi sana. | ah-lee-KOO-wah nah wah-see-WAH-see SAH-nah. | The lost wallet: She was very worried. |  |
+| `c317547ea0` | mwanaume mmoja alisema: "hii ni pochi yako?" | mwah-nah-OO-meh m-MOH-jah ah-lee-SEH-mah: "HEE-ee nee POH-chee YAH-koh?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `476bf33c57` | "ndiyo! asante!" alisema Neema. | "NDEE-yoh! ah-SAHN-teh!" ah-lee-SEH-mah neh-EH-mah. | The lost wallet: “Yes! Thank you!” said Neema. |  |
+| `6b8608b509` | mwishoni alifurahi. "asante Mungu!" | mwee-SHOH-nee ah-lee-foo-RAH-hee. "ah-SAHN-teh MOON-goo!" | The lost wallet: In the end she was happy. “Thank God!” |  |

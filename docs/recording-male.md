@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 0 of 649 recorded so far.
+For a man: these are the forms a man says. 0 of 664 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -844,3 +844,23 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `2a7ea10401` | ndege | NDEH-geh | example for nd: bird; plane |  |
 | `ab36ca51b0` | ngoma | NGOH-mah | name of ng (letter) |  |
 | `323de0accc` | mwanzo | MWAHN-zoh | example for nz: the beginning |  |
+
+## Short texts
+
+| File name | Swahili | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `3f73ec6e7a` | wazi | WAH-zee | Signs in town: Open |  |
+| `a9a9d848c9` | leo pamefungwa | LEH-oh pah-meh-FOON-gwah | Signs in town: Closed today |  |
+| `cb52f310d2` | njia ya kutoka | NJEE-ah yah koo-TOH-kah | Signs in town: Exit |  |
+| `b10d7155ce` | choo | CHOH-oh | Signs in town: Toilet |  |
+| `fef13d0535` | habari! samahani, nimechelewa. | hah-BAH-ree! sah-mah-HAH-nee, nee-meh-cheh-LEH-wah. | A friend who's late: Hi! Sorry, I'm late. |  |
+| `25e1244ced` | mvua inanyesha sana. | m-VOO-ah ee-nah-NYEH-shah SAH-nah. | A friend who's late: It's raining a lot. |  |
+| `2f400dda4a` | niko kwenye basi. | NEE-koh KWEH-nyeh BAH-see. | A friend who's late: I'm on the bus. |  |
+| `b7e70bc802` | nitafika mgahawani baada ya dakika kumi. | nee-tah-FEE-kah m-gah-hah-WAH-nee bah-AH-dah yah dah-KEE-kah KOO-mee. | A friend who's late: I'll be at the café in ten minutes. |  |
+| `4f6510508e` | nina njaa sana! tutaonana! | NEE-nah NJAH-ah SAH-nah! too-tah-oh-NAH-nah! | A friend who's late: I'm very hungry! See you soon! |  |
+| `cd149e8e36` | siku moja, Neema alikwenda sokoni. | SEE-koo MOH-jah, neh-EH-mah ah-lee-KWEHN-dah soh-KOH-nee. | The lost wallet: One day Neema went to the market. |  |
+| `1c1abaf6b3` | ghafla alisema: "pochi yangu iko wapi?" | GHAHF-lah ah-lee-SEH-mah: "POH-chee YAHN-goo EE-koh WAH-pee?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `fa5e7ba1bf` | alikuwa na wasiwasi sana. | ah-lee-KOO-wah nah wah-see-WAH-see SAH-nah. | The lost wallet: She was very worried. |  |
+| `c317547ea0` | mwanaume mmoja alisema: "hii ni pochi yako?" | mwah-nah-OO-meh m-MOH-jah ah-lee-SEH-mah: "HEE-ee nee POH-chee YAH-koh?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `476bf33c57` | "ndiyo! asante!" alisema Neema. | "NDEE-yoh! ah-SAHN-teh!" ah-lee-SEH-mah neh-EH-mah. | The lost wallet: “Yes! Thank you!” said Neema. |  |
+| `6b8608b509` | mwishoni alifurahi. "asante Mungu!" | mwee-SHOH-nee ah-lee-foo-RAH-hee. "ah-SAHN-teh MOON-goo!" | The lost wallet: In the end she was happy. “Thank God!” |  |

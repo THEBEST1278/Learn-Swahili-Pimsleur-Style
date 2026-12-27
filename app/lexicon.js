@@ -583,3 +583,33 @@ return {
   "yako": L("your (for n- words: habari yako, nyumba yako)", ["your"]),
 };
 })();
+
+// Words of the short texts (texts.js).
+Object.assign(window.LEXICON, {
+  "wazi": { en: "open", match: ["open"] },
+  "pamefungwa": { en: "(the place) is closed", match: ["closed"] },
+  "njia": { en: "a way, a road", match: [] },
+  "kutoka": { en: "to go out; from", match: [] },
+  "nitafika": { en: "I'll arrive", match: [] },
+  "mgahawani": { en: "at the café", match: ["at the café"] },
+  "baada": { en: "after (baada ya)", match: [] },
+  "dakika": { en: "minutes", match: ["minutes"] },
+  "tunahitaji": { en: "we need", match: ["we need"] },
+  "usinunue": { en: "don't buy", match: ["don't buy"] },
+  "mara": { en: "a time (mara ya kwanza: the first time)", match: ["time"] },
+  "kwanza": { en: "first", match: ["first"] },
+  "makumbusho": { en: "a museum", match: ["museum"] },
+  "hotelini": { en: "at the hotel", match: ["at the hotel"] },
+  "nimekukumbuka": { en: "I miss you", match: ["i miss you"] },
+  "mpenzi": { en: "dear, love", match: ["dear"] },
+  "lala": { en: "sleep!", match: ["sleep"] },
+  "usiende": { en: "don't go", match: ["don't go"] },
+  "ninakuombea": { en: "I'm praying for you", match: ["i'm praying for you"] },
+  "ghafla": { en: "suddenly", match: ["suddenly"] },
+  "pochi": { en: "a wallet, a purse", match: ["wallet"] },
+  "alikuwa": { en: "(he, she) was, had", match: ["was"] },
+  "wasiwasi": { en: "worry", match: [] },
+  "mwanaume": { en: "a man", match: ["a man"] },
+  "mwishoni": { en: "in the end", match: ["in the end"] },
+  "alifurahi": { en: "(he, she) was happy", match: ["was happy"] },
+});
